@@ -1,0 +1,3 @@
+- [x] Update AppBar in lib/main.dart: center title, background pink, title bold white, menu left, search right
+- [x] Make AppBar icons white in lib/main.dart
+- [x] Enlarge add button, pink background, white text/icon in lib/RedacteursInterface.dart
